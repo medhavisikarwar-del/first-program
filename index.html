@@ -4,9 +4,16 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>first webside</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&display=swap" rel="stylesheet">
 </head>
 <body>
-    <h1>hiiiiii</h1>
+    <h1>This is a webpage</h1>
+    <div id="box1">Lorem ipsum dolor sit amet consectetur adipisicing elit. Omnis quia necessitatibus, consequatur dolorem quae labore similique dolores praesentium esse quod eligendi sed ducimus optio ipsum aperiam unde repellat aspernatur cupiditate!</div>
+    <div id="box2">Lorem ipsum dolor sit amet consectetur adipisicing elit. Dolore distinctio necessitatibus, deleniti autem delectus suscipit.</div>
+    <div id="box3">hiii</div>   
     <p>
         <a target="_blank" href="https://www.youtube.com/watch?v=nXba2-mgn1k&list=PLu0W_9lII9agq5TrH9XLIKQvv0iaF2X3w&index=4">youtube</a>
     </p>
@@ -25,5 +32,33 @@
             </tr>
         </table>
     </p>
+    <form action="post">
+        <label for="username">enter your username:</label>
+        <input type="text" id="username" name="username" placeholder="enter your name">
+        <div>
+            <input type="radio" id="male" name="gender" value="male">
+            <label for="male">male</label>
+            <input type="radio" id="female" name="gender" value="female">
+            <label for="female">female</label>
+        </div>
+        <div>
+            <input type="radio" name="gender" id="trans">
+            <label for="trans">trans</label>
+        </div>
+        <div>
+            <label for="fruitname">Fruitname</label>
+            <select name="fruitname" id="fruitname">
+                <option value="cherry">cherry</option>
+                <option value="banana">banana</option>
+            </select>
+        </div>
+        <button>click me </button>
+    </form>
+    <ul>
+        <li>this is a website 1</li>
+        <li>this is a website 2</li>
+        <li>this is a website 3</li>
+        <li>this is a website 4</li>
+    </ul>
 </body>
 </html>

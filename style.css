@@ -1,4 +1,49 @@
 body{
-    background-color: brown;
-    color: aliceblue;
+    background-image: url(https://wallpapers.com/images/hd/hello-kitty-pink-heart-desktop-wallpaper-j6uehqw6tvr2dsme.jpg);
+    background-repeat: no-repeat ;
+    background-attachment: fixed;
+    background-position: center;
+    background-size: cover;
+}
+h1{
+    font-family: "Press Start 2P";
+    text-shadow: 5px 1px 7px ;
+}
+h1:hover{
+    box-shadow: 5px 5px 5px;
+}
+#box1{
+    font-size: x-large;
+    font-weight: 400;
+    font-style: bold;
+    font-display: fallback;
+    background: linear-gradient(rgb(18, 18, 123),rgb(88, 232, 88));
+    background-repeat: no-repeat;
+}
+#box2{
+    color: rgb(18, 17, 18);
+    background-color: antiquewhite;
+    font-size: x-large;
+    border: 5px solid;
+    margin-top: 10px;
+    width: 250px;
+}
+img{
+    float: left;
+}
+li:nth-child(odd){
+    background-color: beige;
+}
+#box3{
+    height: 23px;
+    width: 54px;
+    background-color: rgb(179, 200, 226);
+    text-align: center;
+    font-size: large;
+    animation: myScale;
+    animation-duration: 5s; timing-function delay iteration-count direction fill-mode;
+}
+@keyframes myScale {
+    from{margin-left: 100%;}
+    to{margin-left: 0%;}
 }
