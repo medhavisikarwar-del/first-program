@@ -49,3 +49,9 @@ body{
 h1{
     font-size: 55px;
 }
+#todoList button,
+#doneList button {
+    margin-left: 5px;
+    border-radius: 8px;
+    cursor: pointer;
+}
